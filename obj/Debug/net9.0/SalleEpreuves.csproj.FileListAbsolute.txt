@@ -1,0 +1,14 @@
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\obj\Debug\net9.0\SalleEpreuves.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\obj\Debug\net9.0\SalleEpreuves.AssemblyInfoInputs.cache
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\obj\Debug\net9.0\SalleEpreuves.AssemblyInfo.cs
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\obj\Debug\net9.0\SalleEpreuves.csproj.CoreCompileInputs.cache
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\bin\Debug\net9.0\SalleEpreuves.exe
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\bin\Debug\net9.0\SalleEpreuves.deps.json
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\bin\Debug\net9.0\SalleEpreuves.runtimeconfig.json
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\bin\Debug\net9.0\SalleEpreuves.dll
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\bin\Debug\net9.0\SalleEpreuves.pdb
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\obj\Debug\net9.0\SalleEpreuves.dll
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\obj\Debug\net9.0\refint\SalleEpreuves.dll
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\obj\Debug\net9.0\SalleEpreuves.pdb
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\obj\Debug\net9.0\SalleEpreuves.genruntimeconfig.cache
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\SalleEpreuves\obj\Debug\net9.0\ref\SalleEpreuves.dll
